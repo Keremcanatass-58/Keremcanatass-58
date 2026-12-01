@@ -80,7 +80,8 @@ A Windows desktop file organizer I made for my Visual Programming final project.
 
 ## ☕ A few non-code facts
 
-- 🎓 Studying Internet & Network Technologies in Kocaeli.
+- 🎓 Associate degree in Internet & Network Technologies, Sinop University — 3.44/4.00 GPA and Honor Certificate.
+- 🪪 Licensed for motorcycles and manual-transmission cars.
 - 🐛 I enjoy debugging. The bugs are still deciding how they feel about me.
 - 🎧 Good music makes a stubborn bug at least 12% less stubborn. *(Unofficial research.)*
 - 🤝 Open to internship and junior backend opportunities, remote or hybrid.
