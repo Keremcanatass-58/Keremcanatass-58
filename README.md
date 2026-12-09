@@ -3,6 +3,7 @@
 
   <br>
 
+  <a href="https://keremcan-portfolyo.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-keremcan--portfolyo.vercel.app-000000?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://github.com/Keremcanatass-58/ritma"><img src="https://img.shields.io/badge/🗓️_Ritma-meet_the_project-7561E8?style=for-the-badge" alt="Meet Ritma"></a>
   <a href="https://kartistt.com.tr"><img src="https://img.shields.io/badge/🎨_Kartist-open_the_studio-41B883?style=for-the-badge" alt="Try Kartist"></a>
   <a href="https://www.linkedin.com/in/keremcan-atas"><img src="https://img.shields.io/badge/💬_Say_hello-LinkedIn-2675B8?style=for-the-badge" alt="Say hello on LinkedIn"></a>
@@ -12,7 +13,7 @@
 
 ## Hey, I'm Keremcan! 👋
 
-I’m an **Internet & Network Technologies student in Kocaeli, Türkiye** who likes turning “what if we built this?” into an actual app. Most days that means C#, .NET, a little too much coffee, and one more tiny detail before I call it done. ☕
+I’m an **Internet & Network Technologies graduate & Junior Full-Stack (.NET) Developer in Kocaeli, Türkiye** who likes turning “what if we built this?” into an actual app. Most days that means C#, .NET, a little too much coffee, and one more tiny detail before I call it done. ☕
 
 ```text
 🎒 Currently:  learning by building
@@ -76,12 +77,11 @@ A Windows desktop file organizer I made for my Visual Programming final project.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-**Also exploring:** Entity Framework Core · Dapper · SignalR · HTML/CSS · Flutter · GitHub Actions
+**Also exploring:** Entity Framework Core · Dapper · SignalR · Flutter · Wireshark · Nmap · Active Directory · Linux · GitHub Actions
 
 ## ☕ A few non-code facts
 
 - 🎓 Associate degree in Internet & Network Technologies, Sinop University — 3.44/4.00 GPA and Honor Certificate.
-- 🪪 A2 motorcycle and Class B manual-transmission driving licences.
 - 🐛 I enjoy debugging. The bugs are still deciding how they feel about me.
 - 🎧 Good music makes a stubborn bug at least 12% less stubborn. *(Unofficial research.)*
 - 🤝 Open to internship and junior backend opportunities, remote or hybrid.
@@ -89,6 +89,7 @@ A Windows desktop file organizer I made for my Visual Programming final project.
 <div align="center">
   <br>
   <b>Got a fun problem to solve? My terminal is open.</b><br><br>
+  <a href="https://keremcan-portfolyo.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/keremcan-atas">LinkedIn</a> ·
   <a href="mailto:keremcanatass13@gmail.com">Email</a> ·
   <a href="https://github.com/Keremcanatass-58">GitHub</a>
